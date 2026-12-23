@@ -3,7 +3,7 @@
 A full-stack web app where students can plan study sessions, set an in-app reminder time for each session, and track their daily progress. Each student sees only their own sessions.
 
 - **Live app:** _add your deployed link here_
-- **GitHub:** https://github.com/kvaitheeswari803/vaitheeswari-
+- **GitHub:https://github.com/ksinduja0504-alt/smart-study-planner
 - **Test login:** `test@example.com` / `test123` _(register this user once on your deployed app, then keep this line)_
 
 ## Features
